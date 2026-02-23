@@ -1,0 +1,27 @@
+﻿<Window x:Class="lecteur_audio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lecteur_audio"
+        mc:Ignorable="d"
+        Title="DMusic"  MaxHeight="231"  Height="231" MaxWidth="395" Width="395">
+    
+    <WrapPanel>
+        <Label Content="Player audio" Width="385" HorizontalAlignment="Center" HorizontalContentAlignment="Center" FontWeight="Bold"/>
+        <TextBox VerticalAlignment="Center" Margin="5" Name="FilePath" Width="256" Text="Ouvrir un fichier mp3..." />
+        <Button x:Name="OpenFile" Margin="5"   Width="100" Height="20" Click="OpenFile_Click" Content="Ouvrir"/>
+
+        <Button x:Name="PlayFile" Margin="6"   Width="115" Height="20" Click="Jouer_Click"  Content="Jouer" />
+        <Button x:Name="PauseFile" Margin="5"   Width="115" Height="20"  Click="Pause_Click" Content="Pause"/>
+        <Button x:Name="StopFile" Margin="5"   Width="115" Height="20"  Click="Stop_Click"  Content="Stop"/>
+
+        <Slider Width="375" Name="vol" Margin="5" Minimum="0" Maximum="100" Value="50" ValueChanged="volume_change" HorizontalContentAlignment="Center"/>
+
+        <ProgressBar x:Name="prog" Height="20" Width="377" Margin="5" Value="0" Minimum="0" Maximum="100"/>
+        <Image Height="57" Width="104"/>
+        <Image Height="57" Width="173" Source="/istockphoto-1494298565-1024x1024.jpg"/>
+    </WrapPanel>
+
+
+</Window>
